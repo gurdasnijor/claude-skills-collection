@@ -1,5 +1,8 @@
 # Claude Skills Collection
 
+[![Run in Smithery](https://smithery.ai/badge/skills/ashleytower)](https://smithery.ai/skills?ns=ashleytower&utm_source=github&utm_medium=badge)
+
+
 A comprehensive, organized collection of Claude AI skills with cross-platform deployment support for Claude Code, Claude Desktop, and AI agents built with the Claude SDK.
 
 ## 📦 What's Included
